@@ -5,12 +5,9 @@
 #include "assignment4.h"
 
 /* Question 1 */
-
 int queue_size(queue_t* q) {
   queue_t* temp = queue_create(q);
   int cnt = 0;
-  int len = 0;
-  int size = 0;
   int temp = 0; // record the future value of dequeue 
 
   queue_t* temp_q = queue_create(); //create a new empty queue
@@ -109,3 +106,4 @@ BTnode_t* next_inorder(BTnode_t* node) {
 
   return parent;  // the last node
 }
+
